@@ -1,0 +1,5 @@
+tech\olivier\bisonet\Controllers\PersonControllers.class
+tech\olivier\bisonet\Repositories\PersonRepository.class
+tech\olivier\bisonet\BisonetApplication.class
+tech\olivier\bisonet\Services\PersonService.class
+tech\olivier\bisonet\Entities\Person.class
